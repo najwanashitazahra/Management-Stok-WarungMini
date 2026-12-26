@@ -7,3 +7,217 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+
+/* ============================= */
+/* STYLE MANAJEMEN BARANG STOKITA */
+/* ============================= */
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f7f5;
+    color: #333;
+    margin: 0;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #248653;
+    color: white;
+    position: fixed;
+    padding: 30px 20px;
+}
+
+.brand {
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 11px;
+    margin-bottom: 45px;
+    color: #d9eee1;
+}
+
+.menu a {
+    display: block;
+    padding: 14px;
+    margin-bottom: 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.menu a.active,
+.menu a:hover {
+    background: #196b40;
+}
+
+.logout-button {
+    margin-top: 30px;
+    width: 100%;
+    padding: 12px;
+    background: #196b40;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+.main-content {
+    margin-left: 240px;
+    padding: 35px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 26px;
+    color: #24583b;
+}
+
+.header p {
+    color: #888;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.admin {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    color: #248653;
+    font-size: 12px;
+}
+
+.content-box,
+.form-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.add-button {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #248653;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+th {
+    color: #24583b;
+    background: #f4f7f5;
+}
+
+.action a,
+.action button {
+    border: none;
+    background: none;
+    color: #248653;
+    cursor: pointer;
+    text-decoration: none;
+    margin-right: 8px;
+    font-size: 12px;
+}
+
+.success {
+    color: #248653;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #24583b;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #248653;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.submit-button,
+.back-button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.submit-button {
+    background: #248653;
+    color: white;
+}
+
+.back-button {
+    background: #eee;
+    color: #333;
+}
+
+.error {
+    color: #d93025;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+@media (max-width: 800px) {
+    .sidebar {
+        width: 180px;
+    }
+
+    .main-content {
+        margin-left: 180px;
+        padding: 20px;
+    }
+}
+

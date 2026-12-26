@@ -188,7 +188,7 @@
 
         <nav class="menu">
             <a href="/dashboard" class="active">Dashboard</a>
-            <a href="#">Data Produk</a>
+            <a href="{{ route('barang.index') }}">Data Produk</a>
             <a href="#">Data Transaksi</a>
             <a href="#">Laporan</a>
         </nav>
