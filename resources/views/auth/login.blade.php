@@ -140,7 +140,7 @@
             <p>Sistem Manajemen Stok Warung</p>
         </div>
 
-        <h2 class="login-title">Welcome Back!</h2>
+        <h2 class="login-title">Login</h2>
         <p class="login-subtitle">Silakan login untuk melanjutkan.</p>
 
         @if ($errors->any())
