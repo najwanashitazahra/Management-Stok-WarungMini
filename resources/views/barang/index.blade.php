@@ -22,6 +22,7 @@
         <nav class="menu">
             <a href="/dashboard">Dashboard</a>
             <a href="{{ route('barang.index') }}" class="active">Data Produk</a>
+            <a href="{{ route('kategori.index') }}">Data Kategori</a>
             <a href="#">Data Transaksi</a>
             <a href="#">Laporan</a>
         </nav>
