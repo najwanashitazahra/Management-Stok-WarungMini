@@ -4,6 +4,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BarangController;
+use App\Http\Controllers\KategoriController;
 
 // Halaman utama
 Route::get('/', function () {
@@ -27,4 +28,11 @@ Route::get('/dashboard', function () {
 // Barang
 Route::middleware('auth')->group(function () {
     Route::resource('barang', BarangController::class);
+});
+
+// Kategori
+Route::middleware('auth')->group(function () {
+    Route::resource('kategori', KategoriController::class)
+        ->except('show')
+        ->parameters(['kategori' => 'kategori']);
 });
