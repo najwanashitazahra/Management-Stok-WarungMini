@@ -23,6 +23,7 @@
             <a href="/dashboard">Dashboard</a>
             <a href="{{ route('barang.index') }}">Data Produk</a>
             <a href="{{ route('kategori.index') }}" class="active">Data Kategori</a>
+            <a href="{{ route('barang.stok-menipis') }}">Stok Menipis</a>
             <a href="#">Data Transaksi</a>
             <a href="#">Laporan</a>
         </nav>

@@ -9,7 +9,7 @@ class BarangController extends Controller
 {
     public function index()
     {
-        $barangs = Barang::latest()->get();
+        $barangs = Barang::orderBy('kode_barang', 'asc')->get();
 
         return view('barang.index', compact('barangs'));
     }
@@ -86,5 +86,14 @@ class BarangController extends Controller
 
         return redirect()->route('barang.index')
             ->with('success', 'Barang berhasil dihapus.');
+    }
+
+    public function stokMenipis()
+    {
+        $barangs = Barang::where('stok', '<=', 10)
+            ->latest()
+            ->get();
+
+        return view('barang.stok-menipis', compact('barangs'));
     }
 }

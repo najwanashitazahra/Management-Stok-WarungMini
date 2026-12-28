@@ -190,6 +190,7 @@
             <a href="/dashboard" class="active">Dashboard</a>
             <a href="{{ route('barang.index') }}">Data Produk</a>
             <a href="{{ route('kategori.index') }}">Data Kategori</a>
+            <a href="{{ route('barang.stok-menipis') }}">Stok Menipis</a>
             <a href="#">Data Transaksi</a>
             <a href="#">Laporan</a>
         </nav>
@@ -218,12 +219,12 @@
         <div class="cards">
             <div class="card">
                 <p>Total Produk</p>
-                <h2>0</h2>
+                <h2>{{ $totalProduk }}</h2>
             </div>
 
             <div class="card">
                 <p>Stok Tersedia</p>
-                <h2>0</h2>
+                <h2>{{ $stokTersedia }}</h2>
             </div>
 
             <div class="card">

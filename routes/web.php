@@ -5,6 +5,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BarangController;
 use App\Http\Controllers\KategoriController;
+use App\Models\Barang;
 
 // Halaman utama
 Route::get('/', function () {
@@ -20,13 +21,19 @@ Route::post('/logout', [AuthController::class, 'logout'])
     ->middleware('auth')
     ->name('logout');
 
-// Dashboard
+// Dasboard
 Route::get('/dashboard', function () {
-    return view('dashboard');
+    $totalProduk = Barang::count();
+    $stokTersedia = Barang::sum('stok');
+
+    return view('dashboard', compact('totalProduk', 'stokTersedia'));
 })->middleware('auth')->name('dashboard');
 
 // Barang
 Route::middleware('auth')->group(function () {
+    Route::get('/stok-menipis', [BarangController::class, 'stokMenipis'])
+        ->name('barang.stok-menipis');
+
     Route::resource('barang', BarangController::class);
 });
 
